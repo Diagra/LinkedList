@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1782972533 source:c:\users\lemei\onedrive\desktop\7.1\cmt 304\practicals\datastructures\main.cpp
+	<iostream>
+	<stdlib.h>
+	<time.h>
+	<stdio.h>
+	<string>
+
+1783006410 source:c:\users\lemei\onedrive\desktop\7.1\cmt 304\practicals\datastructures\payroll.cpp
+	<iostream>
+	<stdlib.h>
+	<time.h>
+	<stdio.h>
+	<string>
+
+1782991074 source:c:\users\lemei\onedrive\desktop\7.1\cmt 304\practicals\datastructures\payroll2.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	<string>
+
